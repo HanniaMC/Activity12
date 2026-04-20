@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frases de Cantinflas</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+</head>
+<body>
+    <div id="app">
+        <h1>Frases de cantinflas</h1>
+        <p>Actividad 12 - Lista mostrada con Vue y v-for</p>
+        <ul>
+            <li v-for="(item,index) in quotes" :key="index">
+            <span>{{ index + 1 }}.</span> {{ item.value }}
+            </li>
+        </ul>
+    </div>
+    <script src="js/app.js"></script>
+</body>
+</html>
